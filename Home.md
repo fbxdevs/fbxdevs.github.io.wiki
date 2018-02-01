@@ -12,7 +12,7 @@ Our website is built using ReactJS and Bootstrap as the primary front-end framew
 * [CodeCademy tutorial](https://www.codecademy.com/learn/react-101)
 * [LearnCode.academy ReactJS video series](https://www.youtube.com/watch?v=MhkGQAoc7bc&list=PLoYCgNOIyGABj2GQSlDRjgvXtqfDxKm5b)
 * [Bootstrap container and layout overview](https://getbootstrap.com/docs/3.3/css/#overview-container)
-[Bootstrap components](https://getbootstrap.com/docs/3.3/components/)
+* [Bootstrap components](https://getbootstrap.com/docs/3.3/components/)
 * [React-Bootstrap library tutorial](https://react-bootstrap.github.io/getting-started/introduction) (This is once you have an idea of how Bootstrap is used, and overrides the regular Bootstrap components)
 
 #### Gulp tutorials
